@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>개인정보처리방침 (Privacy Policy) - Calendar Widget</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Malgun Gothic", sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      line-height: 1.7;
+    }
+    main {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 44px 20px;
+    }
+    .card {
+      background: rgba(30, 41, 59, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    h1 { margin: 0 0 6px; font-size: 24px; }
+    h2 { margin: 24px 0 8px; font-size: 16px; color: #7dd3fc; }
+    p, li { color: #cbd5e1; font-size: 14px; }
+    ul { padding-left: 20px; }
+    a { color: #7dd3fc; }
+    .meta { color: #94a3b8; font-size: 13px; margin-bottom: 20px; }
+    hr { border: none; border-top: 1px solid rgba(148, 163, 184, 0.2); margin: 28px 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>Calendar Widget 개인정보처리방침</h1>
+      <div class="meta">최종 업데이트: 2026-12-08 · <a href="./">홈으로 돌아가기</a></div>
+
+      <h2>1. 수집 및 접근하는 Google 사용자 데이터</h2>
+      <p>Calendar Widget(gcal-widget)은 사용자가 직접 Google OAuth 로그인을 승인한 경우에만 아래 권한을 통해 Google API에 접근합니다.</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/calendar</code>: 사용자의 Google 캘린더 목록 및 일정을 조회하고, 사용자가 요청한 일정의 추가·수정·삭제 및 캘린더 구독 관리 기능을 제공합니다.</li>
+        <li><code>https://www.googleapis.com/auth/userinfo.email</code>: 설정 화면에 현재 연동된 Google 계정 이메일 주소를 표시하기 위해 사용합니다.</li>
+      </ul>
+
+      <h2>2. 데이터 저장 및 전송 방식</h2>
+      <p>본 애플리케이션은 별도의 개발자 서버를 운영하지 않는 로컬 데스크톱 앱입니다. OAuth 액세스/리프레시 토큰과 위젯 설정은 사용자의 PC 내부(로컬 스토리지)에만 저장되며, Google API 서버 외의 어떤 제3자 서버로도 데이터를 전송·공유·판매하지 않습니다.</p>
+
+      <h2>3. 데이터 보관 및 삭제 (연동 해제)</h2>
+      <p>사용자는 언제든지 위젯의 <strong>설정 &gt; 계정 &gt; 해제</strong> 버튼을 눌러 로컬에 저장된 모든 인증 토큰을 즉시 삭제할 수 있으며, <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">Google 계정 권한 관리 페이지</a>에서도 앱의 접근 권한을 철회할 수 있습니다.</p>
+
+      <h2>4. Google API Services User Data Policy 준수</h2>
+      <p>Calendar Widget의 Google API를 통해 수신한 정보의 사용은 <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>의 제한적 사용(Limited Use) 요구사항을 준수합니다.</p>
+
+      <h2>5. 문의처</h2>
+      <p>개인정보 보호 및 앱 이용 문의: <a href="mailto:takebuskim1110@gmail.com">takebuskim1110@gmail.com</a></p>
+
+      <hr />
+
+      <h1>Privacy Policy (English)</h1>
+      <p>Calendar Widget (gcal-widget) is a local Windows desktop widget that connects directly to Google Calendar APIs using OAuth 2.0 when authorized by the user.</p>
+      <ul>
+        <li><strong>Data Accessed:</strong> Google Calendar lists and events (<code>auth/calendar</code>) to display and manage schedules, and account email (<code>auth/userinfo.email</code>) to display the connected account in Settings.</li>
+        <li><strong>Local-Only Processing:</strong> All OAuth tokens and preferences are stored strictly on the user's own device. No personal or calendar data is collected by, transmitted to, or shared with any developer backend or third party.</li>
+        <li><strong>Revocation:</strong> Users may disconnect and remove local tokens at any time from Settings &gt; Account, or revoke access in their Google Account permissions.</li>
+        <li><strong>Limited Use:</strong> Calendar Widget's use and transfer of information received from Google APIs adheres to the Google API Services User Data Policy, including the Limited Use requirements.</li>
+        <li><strong>Contact:</strong> <a href="mailto:takebuskim1110@gmail.com">takebuskim1110@gmail.com</a></li>
+      </ul>
+    </div>
+  </main>
+</body>
+</html>

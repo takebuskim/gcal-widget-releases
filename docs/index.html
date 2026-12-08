@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calendar Widget (gcal-widget)</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Malgun Gothic", sans-serif;
+      background: #0f172a;
+      color: #f8fafc;
+      line-height: 1.6;
+    }
+    main {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 20px;
+    }
+    .card {
+      background: rgba(30, 41, 59, 0.8);
+      border: 1px solid rgba(148, 163, 184, 0.2);
+      border-radius: 16px;
+      padding: 28px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .sub { color: #94a3b8; margin: 0 0 24px; }
+    ul { padding-left: 20px; color: #cbd5e1; }
+    li { margin-bottom: 8px; }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    a.btn {
+      display: inline-block;
+      padding: 10px 18px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 14px;
+    }
+    a.primary { background: #2563eb; color: #ffffff; }
+    a.secondary { background: rgba(148, 163, 184, 0.16); color: #e2e8f0; border: 1px solid rgba(148, 163, 184, 0.3); }
+    footer {
+      margin-top: 24px;
+      font-size: 13px;
+      color: #94a3b8;
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    footer a { color: #7dd3fc; text-decoration: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="card">
+      <h1>Calendar Widget</h1>
+      <p class="sub">Windows 바탕화면 고정형 Google Calendar 데스크톱 위젯 (gcal-widget)</p>
+      <ul>
+        <li>Google 캘린더의 기본 캘린더, 공유 캘린더, 공휴일, 구독 캘린더를 바탕화면 위젯에서 한눈에 확인합니다.</li>
+        <li>달력 날짜 클릭·더블클릭으로 일정을 추가·수정·삭제하고 Google 캘린더와 실시간 동기화합니다.</li>
+        <li>모든 OAuth 인증 토큰과 일정 데이터는 사용자의 로컬 PC에서만 처리되며 외부 서버로 전송되지 않습니다.</li>
+      </ul>
+      <div class="actions">
+        <a class="btn primary" href="https://github.com/takebuskim/gcal-widget-releases/releases/latest">최신 버전 다운로드</a>
+        <a class="btn secondary" href="./privacy.html">개인정보처리방침 (Privacy Policy)</a>
+      </div>
+      <footer>
+        <span>문의: <a href="mailto:takebuskim1110@gmail.com">takebuskim1110@gmail.com</a></span>
+        <a href="./privacy.html">개인정보처리방침</a>
+        <a href="https://github.com/takebuskim/gcal-widget-releases">GitHub Releases</a>
+      </footer>
+    </div>
+  </main>
+</body>
+</html>

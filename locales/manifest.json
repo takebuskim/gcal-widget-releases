@@ -7,7 +7,8 @@
       "nativeName": "简体中文",
       "file": "zh-CN.json",
       "version": "1.0.0",
-      "localeTag": "zh-CN"
+      "localeTag": "zh-CN",
+      "sizeBytes": 16837
     },
     {
       "code": "es",
@@ -15,7 +16,8 @@
       "nativeName": "Español",
       "file": "es.json",
       "version": "1.0.0",
-      "localeTag": "es-ES"
+      "localeTag": "es-ES",
+      "sizeBytes": 17314
     },
     {
       "code": "ja",
@@ -23,7 +25,8 @@
       "nativeName": "日本語",
       "file": "ja.json",
       "version": "1.0.0",
-      "localeTag": "ja-JP"
+      "localeTag": "ja-JP",
+      "sizeBytes": 18787
     }
   ]
 }

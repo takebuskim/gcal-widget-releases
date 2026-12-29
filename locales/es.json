@@ -2,7 +2,7 @@
   "code": "es",
   "name": "Spanish",
   "nativeName": "Español",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "localeTag": "es-ES",
   "messages": {
     "common.cancel": "Cancelar",
@@ -385,6 +385,9 @@
     "details.memoPlaceholder": "Escribe notas o descripción",
     "toast.eventSaved": "Evento guardado.",
     "layout.equalWidth": "Ancho igual",
-    "layout.equalHeight": "Alto igual"
+    "layout.equalHeight": "Alto igual",
+    "settings.supportLabel": "Apoyar al desarrollador",
+    "settings.supportTitle": "Propina al desarrollador",
+    "settings.supportDesc": "Ayuda a mantener y mejorar este widget."
   }
 }

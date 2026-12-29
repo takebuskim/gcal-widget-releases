@@ -2,7 +2,7 @@
   "code": "zh-CN",
   "name": "Chinese (Simplified)",
   "nativeName": "简体中文",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "localeTag": "zh-CN",
   "messages": {
     "common.cancel": "取消",
@@ -385,6 +385,9 @@
     "details.memoPlaceholder": "输入备注或说明",
     "toast.eventSaved": "日程已保存。",
     "layout.equalWidth": "等宽",
-    "layout.equalHeight": "等高"
+    "layout.equalHeight": "等高",
+    "settings.supportLabel": "赞助开发者",
+    "settings.supportTitle": "打赏开发者",
+    "settings.supportDesc": "支持本组件的持续开发与维护。"
   }
 }

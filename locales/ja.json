@@ -2,7 +2,7 @@
   "code": "ja",
   "name": "Japanese",
   "nativeName": "日本語",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "localeTag": "ja-JP",
   "messages": {
     "common.cancel": "キャンセル",
@@ -385,6 +385,9 @@
     "details.memoPlaceholder": "メモや説明を入力",
     "toast.eventSaved": "予定を保存しました。",
     "layout.equalWidth": "幅を均等",
-    "layout.equalHeight": "高さを均等"
+    "layout.equalHeight": "高さを均等",
+    "settings.supportLabel": "開発者を支援",
+    "settings.supportTitle": "開発者へチップ",
+    "settings.supportDesc": "ウィジェットの開発と維持の励みになります。"
   }
 }
